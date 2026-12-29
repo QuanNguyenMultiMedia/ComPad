@@ -1,6 +1,6 @@
 # ComPad for Mac
 
-ComPad turns an iPhone or iPad into a trackpad, keyboard, numpad and remote for your Mac.
+ComPad turns an iPhone or iPad into a trackpad, keyboard, numpad and remote for your Mac. It is made by [Studio Dot Below](https://dotbelow.web.app).
 
 [Download it and see how to set it up](https://dotbelow.web.app/compad)
 
